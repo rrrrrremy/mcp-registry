@@ -1,0 +1,16 @@
+name: partspec
+type: remote
+meta:
+  category: development
+  tags:
+    - cad
+    - engineering
+    - 3d
+    - remote
+about:
+  title: PartSpec
+  description: Search and download STEP CAD models of real standard parts (screws, bearings, motors, boards) and generate sized parts from cited standards
+  icon: https://www.google.com/s2/favicons?domain=partspec.dev&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.partspec.dev/mcp
