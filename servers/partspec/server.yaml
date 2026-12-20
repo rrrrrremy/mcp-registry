@@ -1,5 +1,7 @@
 name: partspec
 type: remote
+dynamic:
+  tools: true
 meta:
   category: development
   tags:
@@ -9,8 +11,10 @@ meta:
     - remote
 about:
   title: PartSpec
-  description: Search and download STEP CAD models of real standard parts (screws, bearings, motors, boards) and generate sized parts from cited standards
-  icon: https://www.google.com/s2/favicons?domain=partspec.dev&sz=64
+  description: Search 13,635 verified STEP CAD models and run 80 parametric generators for fasteners, bearings, motors, connectors, and boards
+  icon: https://partspec.dev/favicon.ico
 remote:
   transport_type: streamable-http
   url: https://mcp.partspec.dev/mcp
+source:
+  project: https://github.com/rrrrrremy/partspec-mcp
